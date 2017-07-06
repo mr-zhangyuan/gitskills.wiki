@@ -1,10 +1,10 @@
-# gitskills
+# 接口文档## 
 
-##1,获取短信验证码接口  
+##1,获取短信验证码接口 ##  
 http://security.zuhaoche.cn/api/service/captcha
-*方式post
-*参数mobile=
-*返回值success:  值为1，成功。2，失败
+**方式post**
+**参数mobile=**
+**返回值success:  值为1，成功。2，失败**
 
 
 ##2，登录检查接口
